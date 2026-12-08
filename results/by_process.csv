@@ -1,0 +1,4 @@
+process,products,median_weight_g,median_package_price,median_price_per_100g
+honey,32,500.0000,21.2750,4.0685
+natural,32,375.0000,14.5950,4.0345
+washed,32,250.0000,10.9250,4.0280
